@@ -9,7 +9,6 @@ import (
 	"net/url"
 	"strconv"
 	"strings"
-	"time"
 
 	"github.com/nauman/distributed-rate-limiter/pkg/limiter"
 )
